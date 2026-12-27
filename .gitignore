@@ -1,0 +1,10 @@
+.DS_Store
+
+# 大文件未随仓库上传（见 README「文件」）
+deps/MediaPipe.tox
+*.wav
+*.asd
+
+# Ableton 自动备份
+**/Backup/
+Icon*
